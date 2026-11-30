@@ -1,0 +1,68 @@
+
+/* V21.8: the Platdo City look. Its own type (Bahnschrift, condensed for titles), cut-corner buttons with an amber edge,
+   square panels with an accent bar, angled tabs, keycap prompts and slide-in notices, on every City screen and the phone. */
+:root{--pc-font:Bahnschrift,'DIN Alternate','DIN Condensed','Barlow Semi Condensed','Roboto Condensed','Segoe UI',sans-serif;--pc-accent:#ffb02e;--pc-accent-hi:#ffd27a;--pc-accent-ink:#1d1406;--pc-teal:#3fd0c9;--pc-ink:#f4f2ec;--pc-muted:#aab3bd;--pc-panel:linear-gradient(165deg,rgba(27,34,43,.97),rgba(14,18,24,.97));--pc-btn:linear-gradient(180deg,#36414d,#262e37);--pc-btn-hi:linear-gradient(180deg,#43505e,#2e3843);--pc-line:rgba(255,255,255,.13);--pc-cut:9px}
+#cityRoot#cityRoot#cityRoot,#cityRoot#cityRoot#cityRoot button,#cityRoot#cityRoot#cityRoot input,#cityRoot#cityRoot#cityRoot select,#cityRoot#cityRoot#cityRoot textarea,#cityRoot#cityRoot#cityRoot .platdo-os,#cityRoot#cityRoot#cityRoot .platdo-os h3,#cityRoot#cityRoot#cityRoot .platdo-os p{font-family:var(--pc-font)}
+/* title screen */
+#cityRoot#cityRoot#cityRoot .title-shell h1{font-family:var(--pc-font);font-stretch:75%;font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:.92}
+#cityRoot#cityRoot#cityRoot .title-shell h1 small{font-stretch:100%;letter-spacing:.32em;color:var(--pc-accent)}
+#cityRoot#cityRoot#cityRoot .title-shell .eyebrow,#cityRoot#cityRoot#cityRoot .panel .eyebrow{color:var(--pc-accent);letter-spacing:.28em;font-weight:600}
+#cityRoot#cityRoot#cityRoot .title-menu.v2-title-menu button{border-radius:0;clip-path:polygon(var(--pc-cut) 0,100% 0,100% calc(100% - var(--pc-cut)),calc(100% - var(--pc-cut)) 100%,0 100%,0 var(--pc-cut));background:rgba(16,21,28,.78);border:1px solid var(--pc-line);box-shadow:inset 3px 0 0 var(--pc-accent);font-stretch:87.5%;letter-spacing:.04em}
+#cityRoot#cityRoot#cityRoot .v2-menu-main button .v2-label b{font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+#cityRoot#cityRoot#cityRoot .v2-menu-main button:hover:not(:disabled),#cityRoot#cityRoot#cityRoot .title-menu.v2-title-menu .v2-menu-more button:hover{background:rgba(36,46,58,.9);box-shadow:inset 6px 0 0 var(--pc-accent)}
+#cityRoot#cityRoot#cityRoot .v2-menu-main button.primary{background:linear-gradient(180deg,var(--pc-accent-hi),var(--pc-accent));color:var(--pc-accent-ink);box-shadow:none}
+#cityRoot#cityRoot#cityRoot .v2-menu-main button.primary:hover:not(:disabled){background:linear-gradient(180deg,#ffe2a3,#ffbd4a)}
+#cityRoot#cityRoot#cityRoot .title-menu.v2-title-menu button.v2-menu-exit{clip-path:none;box-shadow:none;background:transparent}
+/* panels */
+#cityRoot#cityRoot#cityRoot .shade{background:radial-gradient(120% 90% at 50% 0%,rgba(20,26,34,.6),rgba(5,7,10,.82))}
+#cityRoot#cityRoot#cityRoot .panel{background:var(--pc-panel);border:1px solid var(--pc-line);border-top:0;border-radius:4px;box-shadow:0 26px 80px rgba(0,0,0,.6),inset 0 3px 0 var(--pc-accent);padding-top:30px}
+#cityRoot#cityRoot#cityRoot .panel-header{position:relative;padding-bottom:12px;border-bottom:1px solid var(--pc-line);background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(255,255,255,.018) 14px 28px)}
+#cityRoot#cityRoot#cityRoot .panel h2{font-family:var(--pc-font);font-stretch:75%;font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(28px,3.6vw,40px);line-height:1}
+#cityRoot#cityRoot#cityRoot .panel h3{font-stretch:87.5%;font-weight:700;letter-spacing:.02em}
+#cityRoot#cityRoot#cityRoot .panel .card{border-radius:3px;border:1px solid var(--pc-line);background:rgba(255,255,255,.035)}
+#cityRoot#cityRoot#cityRoot .panel .card.selected{border-color:var(--pc-accent);background:rgba(255,176,46,.08);box-shadow:inset 3px 0 0 var(--pc-accent)}
+/* buttons: cut corners, an amber edge, a lift on hover */
+#cityRoot#cityRoot#cityRoot .panel button{border-radius:0;clip-path:polygon(var(--pc-cut) 0,100% 0,100% calc(100% - var(--pc-cut)),calc(100% - var(--pc-cut)) 100%,0 100%,0 var(--pc-cut));background:var(--pc-btn);border:1px solid rgba(255,255,255,.16);color:var(--pc-ink);font-weight:600;font-stretch:87.5%;letter-spacing:.03em;box-shadow:inset 0 1px 0 rgba(255,255,255,.1);transition:background .12s,box-shadow .12s,transform .12s,filter .12s}
+#cityRoot#cityRoot#cityRoot .panel button:hover:not(:disabled){background:var(--pc-btn-hi);box-shadow:inset 3px 0 0 var(--pc-accent),inset 0 1px 0 rgba(255,255,255,.14);transform:translateY(-1px)}
+#cityRoot#cityRoot#cityRoot .panel button:active:not(:disabled){transform:translateY(1px);filter:brightness(.9)}
+#cityRoot#cityRoot#cityRoot .panel button:focus-visible{outline:0;box-shadow:inset 0 0 0 2px var(--pc-teal)}
+#cityRoot#cityRoot#cityRoot .panel button:disabled{opacity:.42;filter:grayscale(.5)}
+#cityRoot#cityRoot#cityRoot .panel button.primary{background:linear-gradient(180deg,var(--pc-accent-hi),var(--pc-accent));color:var(--pc-accent-ink);border-color:#ffe0a0;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+#cityRoot#cityRoot#cityRoot .panel button.primary:hover:not(:disabled){background:linear-gradient(180deg,#ffe4ad,#ffbe4c);box-shadow:0 0 0 1px #ffe0a0,inset 0 1px 0 rgba(255,255,255,.5)}
+#cityRoot#cityRoot#cityRoot .panel button.ghost{background:transparent;border-color:rgba(255,255,255,.22)}
+#cityRoot#cityRoot#cityRoot .panel-header button.ghost{text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+#cityRoot#cityRoot#cityRoot .panel button.danger{color:#ffb0a6;border-color:rgba(255,122,107,.38);background:linear-gradient(180deg,rgba(120,40,34,.55),rgba(80,24,20,.55))}
+#cityRoot#cityRoot#cityRoot .panel input,#cityRoot#cityRoot#cityRoot .panel select{border-radius:2px;background:#10151b;border:1px solid rgba(255,255,255,.2)}
+#cityRoot#cityRoot#cityRoot .panel input[type=range],#cityRoot#cityRoot#cityRoot .panel input[type=checkbox]{accent-color:var(--pc-accent)}
+#cityRoot#cityRoot#cityRoot .panel :focus-visible{outline-color:var(--pc-teal)}
+/* tabs */
+#cityRoot#cityRoot#cityRoot .tabs{gap:4px;border-bottom:1px solid var(--pc-line)}
+#cityRoot#cityRoot#cityRoot .tabs button{clip-path:polygon(8px 0,calc(100% - 8px) 0,100% 100%,0 100%);border:0;background:rgba(255,255,255,.05);text-transform:uppercase;letter-spacing:.12em;font-size:12.5px;padding:10px 22px;min-height:40px;box-shadow:none}
+#cityRoot#cityRoot#cityRoot .tabs button.active{background:linear-gradient(180deg,var(--pc-accent-hi),var(--pc-accent));color:var(--pc-accent-ink)}
+/* pause menu */
+#cityRoot#cityRoot#cityRoot .v2-pause>.v2-pause-resume{border-radius:0;font-size:22px}
+#cityRoot#cityRoot#cityRoot .v2-pause-group{border-radius:3px;border:1px solid var(--pc-line);background:rgba(255,255,255,.025);box-shadow:inset 0 2px 0 rgba(255,176,46,.55)}
+#cityRoot#cityRoot#cityRoot .v2-pause-group h3{color:var(--pc-accent);letter-spacing:.26em;font-weight:700}
+#cityRoot#cityRoot#cityRoot .v2-pause-buttons button{text-align:left;justify-content:flex-start}
+#cityRoot#cityRoot#cityRoot .setting output{color:var(--pc-accent)}
+/* shops */
+#cityRoot#cityRoot#cityRoot .shop-item{border-left:3px solid transparent;border-radius:2px}
+#cityRoot#cityRoot#cityRoot .shop-item:hover{border-left-color:var(--pc-accent)}
+#cityRoot#cityRoot#cityRoot .shop-item strong{font-stretch:87.5%;letter-spacing:.02em}
+/* the prompt: keycaps */
+#cityRoot#cityRoot#cityRoot #cityPrompt{font-family:var(--pc-font);letter-spacing:.03em;background:rgba(10,14,19,.84);border:1px solid rgba(255,255,255,.14);border-left:3px solid var(--pc-accent);border-radius:2px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#cityRoot#cityRoot#cityRoot #cityPrompt kbd{display:inline-block;min-width:1.7em;text-align:center;background:linear-gradient(180deg,#fbf8ef,#d9d3c4);color:#14171b;border:0;border-radius:4px;box-shadow:0 2px 0 #8a8273,0 3px 6px rgba(0,0,0,.4);font-family:var(--pc-font);font-weight:700;padding:1px 7px;margin:0 3px}
+/* notices */
+#cityRoot#cityRoot#cityRoot #cityToast{font-family:var(--pc-font);letter-spacing:.02em;background:linear-gradient(90deg,rgba(14,19,25,.95),rgba(20,27,35,.92));border:1px solid rgba(255,255,255,.12);border-left:4px solid var(--pc-accent);border-radius:2px;box-shadow:0 14px 40px rgba(0,0,0,.5);transform:translateX(-50%) translateY(-8px);transition:opacity .18s,transform .18s}
+#cityRoot#cityRoot#cityRoot #cityToast.show{transform:translateX(-50%) translateY(0)}
+#cityRoot#cityRoot#cityRoot #citySubtitle{font-family:var(--pc-font);letter-spacing:.02em}
+/* the HUD */
+#cityRoot#cityRoot#cityRoot #cityHud{font-family:var(--pc-font)}
+#cityRoot#cityRoot#cityRoot #cityDistrict{font-stretch:75%;text-transform:uppercase;letter-spacing:.14em;font-weight:700}
+#cityRoot#cityRoot#cityRoot #cityAmmo{font-stretch:75%;font-weight:700;letter-spacing:.04em}
+/* the wardrobe and fitting rooms, car customisation and the dealers have their own layouts: they take the buttons and badges too */
+#cityRoot#cityRoot#cityRoot .cw .cw-actions button,#cityRoot#cityRoot#cityRoot .cw .cw-buyall button,#cityRoot#cityRoot#cityRoot .cw .cw-random button,#cityRoot#cityRoot#cityRoot .dv-buttons button,#cityRoot#cityRoot#cityRoot .cmods-buy{border-radius:0;clip-path:polygon(var(--pc-cut) 0,100% 0,100% calc(100% - var(--pc-cut)),calc(100% - var(--pc-cut)) 100%,0 100%,0 var(--pc-cut));background:var(--pc-btn);border:1px solid rgba(255,255,255,.16);color:var(--pc-ink);font-weight:600;font-stretch:87.5%;letter-spacing:.03em}
+#cityRoot#cityRoot#cityRoot .cw .cw-actions button.primary,#cityRoot#cityRoot#cityRoot .cmods-buy.open,#cityRoot#cityRoot#cityRoot .dv-buttons button.primary{background:linear-gradient(180deg,var(--pc-accent-hi),var(--pc-accent));color:var(--pc-accent-ink);border-color:#ffe0a0;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+#cityRoot#cityRoot#cityRoot .cw .cw-title,#cityRoot#cityRoot#cityRoot .cmods-crumb{font-stretch:75%;text-transform:uppercase;letter-spacing:.03em}
+#cityRoot#cityRoot#cityRoot .cw .cw-wallet,#cityRoot#cityRoot#cityRoot .cmods-wallet{border-radius:2px;background:rgba(255,176,46,.14);color:var(--pc-accent-hi);border:1px solid rgba(255,176,46,.35)}
+#cityRoot#cityRoot#cityRoot .cw .cw-close{border-radius:2px}

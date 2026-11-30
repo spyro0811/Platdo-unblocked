@@ -1,0 +1,1 @@
+/* Pictures of each update for the update log (V7.6 on). */window.PlatdoReleaseGallery=window.PlatdoReleaseGallery||{};window.PlatdoReleaseGallery["19.6"]=[["assets/images/f8dd772159814a5b9770.jpg","The City menu now: Sandbox and Friends and multiplayer"],["assets/images/374dd60405193e1a22bf.jpg","The phone's Contacts is empty until the story mode comes"]];

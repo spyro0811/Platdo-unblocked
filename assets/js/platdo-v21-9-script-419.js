@@ -1,0 +1,1 @@
+/* Pictures of each update for the update log (V7.6 on). */window.PlatdoReleaseGallery=window.PlatdoReleaseGallery||{};window.PlatdoReleaseGallery["20.3"]=[["assets/images/e3ebf013ee7f0d131c45.jpg","Sprinting across the beach, leaning into the turn"],["assets/images/388b17357b4da7180580.jpg","Dying: the picture drains to grey under the Dead screen"]];
