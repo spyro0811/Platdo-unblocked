@@ -1,0 +1,1 @@
+/* Pictures of each update for the update log (V7.6 on). */window.PlatdoReleaseGallery=window.PlatdoReleaseGallery||{};window.PlatdoReleaseGallery["20.7"]=[["assets/images/10bcf3de6b5940fad1b6.jpg","A 6-7 at midday: shoppers' cars and bikes in front, people going in and out"],["assets/images/3cd99e9e8fbdb4652c3a.jpg","A shopper on the way in, past a parked car"]];
